@@ -1,0 +1,26 @@
+{
+  "name": "demo-marketplace",
+  "owner": {
+    "name": "Demo Team"
+  },
+  "metadata": {
+    "description": "A small demo marketplace with everyday productivity plugins for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "meeting-minutes",
+      "source": "./plugins/meeting-minutes",
+      "description": "Turns messy meeting notes into clear minutes with decisions and action items.",
+      "version": "1.0.0",
+      "category": "productivity"
+    },
+    {
+      "name": "budget-buddy",
+      "source": "./plugins/budget-buddy",
+      "description": "Summarises a list of personal transactions into a simple monthly spending overview.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

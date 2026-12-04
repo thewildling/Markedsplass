@@ -1,0 +1,9 @@
+{
+  "name": "budget-buddy",
+  "description": "Summarises a list of personal transactions into a simple monthly spending overview.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Demo Team"
+  },
+  "keywords": ["budget", "spending", "personal-finance", "csv"]
+}

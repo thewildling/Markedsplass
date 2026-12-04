@@ -1,0 +1,9 @@
+{
+  "name": "meeting-minutes",
+  "description": "Turns messy meeting notes into clear minutes with decisions and action items.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Demo Team"
+  },
+  "keywords": ["meetings", "minutes", "action-items", "productivity"]
+}
