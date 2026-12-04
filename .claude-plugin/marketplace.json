@@ -21,6 +21,20 @@
       "description": "Summarises a list of personal transactions into a simple monthly spending overview.",
       "version": "1.0.0",
       "category": "productivity"
+    },
+    {
+      "name": "norway-stats",
+      "source": "./plugins/norway-stats",
+      "description": "MCP server with live numbers from Statistics Norway (SSB): inflation, value of money over time and mortgage rates.",
+      "version": "1.0.0",
+      "category": "data"
+    },
+    {
+      "name": "chart-studio",
+      "source": "./plugins/chart-studio",
+      "description": "Turns data from Statistics Norway (SSB) into clean charts in a fixed blue and beige/soft-orange design.",
+      "version": "1.0.0",
+      "category": "data"
     }
   ]
 }

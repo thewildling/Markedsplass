@@ -1,0 +1,9 @@
+{
+  "name": "chart-studio",
+  "description": "Turns data from Statistics Norway (SSB) into clean charts in a fixed blue and beige/soft-orange design.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Demo Team"
+  },
+  "keywords": ["charts", "graphs", "ssb", "visualisation", "design"]
+}

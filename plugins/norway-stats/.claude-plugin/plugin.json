@@ -1,0 +1,9 @@
+{
+  "name": "norway-stats",
+  "description": "MCP server that looks up live numbers from Statistics Norway (SSB): inflation, what money was worth in earlier years, and mortgage interest rates.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Demo Team"
+  },
+  "keywords": ["mcp", "ssb", "statistics", "inflation", "interest-rates"]
+}

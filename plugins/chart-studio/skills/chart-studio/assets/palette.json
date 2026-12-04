@@ -1,0 +1,10 @@
+{
+  "series": ["#0B2545", "#2E6DB4", "#8DB8E2", "#E8915B", "#C9A27A"],
+  "accent": "#E8915B",
+  "background": "#FBF8F3",
+  "panel": "#F2E8D8",
+  "grid": "#E4D9C6",
+  "text": "#1B2A3A",
+  "muted": "#6B7A8C",
+  "font": "Segoe UI, Helvetica, Arial, sans-serif"
+}
