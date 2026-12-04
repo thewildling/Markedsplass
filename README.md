@@ -1,6 +1,6 @@
 # Demo Plugin Marketplace
 
-A small Claude Code plugin marketplace with four everyday example plugins, made for demos.
+A small Claude Code plugin marketplace with five everyday example plugins, made for demos.
 
 | Plugin | What it does |
 |--------|--------------|
@@ -8,6 +8,7 @@ A small Claude Code plugin marketplace with four everyday example plugins, made 
 | **budget-buddy** | Summarises a list of personal transactions into a simple monthly spending overview. |
 | **norway-stats** | MCP server with live data from [Statistics Norway (SSB)](https://data.ssb.no): inflation, what money was worth in earlier years, and mortgage rates. |
 | **chart-studio** | Draws line and bar charts from SSB data (or any CSV) in a fixed design of blues with beige/soft-orange accents. |
+| **plain-language** | Rewrites complicated text into short, clear plain language (a skill with only a `SKILL.md`). |
 
 ## Structure
 
@@ -37,6 +38,7 @@ In Claude Code:
 /plugin install budget-buddy@demo-marketplace
 /plugin install norway-stats@demo-marketplace
 /plugin install chart-studio@demo-marketplace
+/plugin install plain-language@demo-marketplace
 ```
 
 Then ask, for example:
@@ -45,3 +47,4 @@ Then ask, for example:
 - *"What is inflation in Norway right now, and what would 100 kr from 1990 be worth today?"*
 - *"What are mortgage rates at the moment?"*
 - *"Show me a chart of mortgage rates since 2020, floating vs. fixed."*
+- *"Rewrite this letter in plain language: …"*

@@ -1,0 +1,9 @@
+{
+  "name": "plain-language",
+  "description": "Rewrites complicated text into short, clear plain language.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Demo Team"
+  },
+  "keywords": ["writing", "plain-language", "clarity"]
+}
