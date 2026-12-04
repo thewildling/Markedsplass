@@ -35,6 +35,13 @@
       "description": "Turns data from Statistics Norway (SSB) into clean charts in a fixed blue and beige/soft-orange design.",
       "version": "1.0.0",
       "category": "data"
+    },
+    {
+      "name": "plain-language",
+      "source": "./plugins/plain-language",
+      "description": "Rewrites complicated text into short, clear plain language.",
+      "version": "1.0.0",
+      "category": "productivity"
     }
   ]
 }
